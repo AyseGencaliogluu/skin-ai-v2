@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+mobile/node_modules/
+backend/venv/
+
+# Expo
+.expo/
+mobile/.expo/
+mobile/.expo-shared/
+dist/
+web-build/
+expo-env.d.ts
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+backend/__pycache__/
+backend/**/*.pyc
+
+# Database
+backend/skin_ai.db
+
+# Uploads
+backend/uploads/
+backend/uploads/crops/
+
+# AI Models
+backend/models/*.h5
+backend/models/*.keras
+backend/models/*.pt
+
+# Environment
+.env
+.env.*
+*.env
+backend/.env
+mobile/.env
+
+# IDE
+.vscode/
+mobile/.vscode/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# Native
+/ios
+/android
+mobile/ios
+mobile/android
